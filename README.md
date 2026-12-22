@@ -125,4 +125,4 @@ Graphs are built with [KeplerMapper](https://kepler-mapper.scikit-tda.org/).
 
 ## Contact
 
-Emma Tassi - [email to be added]
+Emma Tassi - [emma.tassi@policlinico.mi.it]
