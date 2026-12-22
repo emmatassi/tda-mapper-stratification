@@ -1,0 +1,22 @@
+# Data and results: subject-level information, never commit
+data/
+results/
+*.csv
+*.xlsx
+*.mat
+*.pkl
+*.pickle
+*.nii
+*.nii.gz
+
+# Notebooks store outputs: only the tutorial on simulated data is shared
+*.ipynb
+!examples/tutorial.ipynb
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.DS_Store
+venv/
